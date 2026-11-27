@@ -2,6 +2,11 @@
   "name": "DutchBoy Flutter",
   "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
   "postCreateCommand": "bash .devcontainer/setup.sh",
+  "containerEnv": {
+    "ANDROID_HOME": "/usr/lib/android-sdk",
+    "ANDROID_SDK_ROOT": "/usr/lib/android-sdk",
+    "JAVA_HOME": "/usr/lib/jvm/java-17-openjdk-amd64"
+  },
   "forwardPorts": [8080],
   "portsAttributes": {
     "8080": { "label": "Flutter Web", "onAutoForward": "openPreview" }

@@ -16,6 +16,17 @@ Check the local Flutter and Android setup with:
 flutter doctor
 ```
 
+The devcontainer setup installs the Android SDK, platform tools, and Java 17.
+If you are using an existing container after pulling these changes, run:
+
+```sh
+bash .devcontainer/setup.sh
+flutter doctor --android-licenses
+flutter doctor -v
+```
+
+Accept the Android SDK license prompts, then reopen the terminal if needed.
+
 ## Run the app
 
 ```sh
