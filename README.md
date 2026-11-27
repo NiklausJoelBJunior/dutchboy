@@ -68,6 +68,13 @@ The current Android release build uses the default debug signing key for
 testing and sideloading. Configure a private release keystore before publishing
 to Google Play; never commit signing keys or passwords to this repository.
 
+## Automatic Android builds
+
+Every push triggers the **Build Android APK** GitHub Actions workflow. When it
+finishes successfully, open the run under the repository's **Actions** tab and
+download the `dutchboy-android-apk` artifact. Extract it to get
+`app-release.apk`, then install it on an Android device as described above.
+
 ## Web
 
 Run the web version locally:
